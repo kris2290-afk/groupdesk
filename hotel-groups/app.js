@@ -1,7 +1,7 @@
 // ─── CONFIG ───────────────────────────────────────────────────────────────────
 // PASTE YOUR SUPABASE KEYS HERE (step 3 of setup guide)
 const SUPABASE_URL = 'https://pyonucqyqyypvnkzckui.supabase.co/rest/v1/';
-const SUPABASE_ANON_KEY = 'sb_publishable_e4qTn_qBJTDoW7pS8tY1XQ_zJ7IPXo1';
+const SUPABASE_ANON_KEY = 'sb_secret_Lk9o70Mx6eUcZNYT8AhOdw_uWA-S5MR';
 
 const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
